@@ -1,0 +1,20 @@
+{
+  "items/miner_lantern/model.qb": [
+    { "surface": "flame", "matrix": "lantern", "color": "#e8642c" },
+    { "surface": "glow", "matrix": "lantern", "color": "#e2b443" }
+  ],
+  "items/miner_helmet/model.qb": [
+    { "surface": "flame", "matrix": "hat_3", "color": "#f4f2ea" },
+    { "surface": "glow", "matrix": "hat_3", "color": "#e2b443" }
+  ],
+  "items/miner_helmet/model_female.qb": [
+    { "surface": "flame", "matrix": "hat_3", "color": "#f4f2ea" },
+    { "surface": "glow", "matrix": "hat_3", "color": "#e2b443" }
+  ],
+  "world/workbenches/cook.qb": [
+    { "surface": "flame", "color": "#f2c43c" },
+    { "surface": "flame", "color": "#e8642c" }
+  ],
+  "characters/hearthling/male/skeleton/head.qb": [{ "surface": "ember", "color": "#e8642c" }],
+  "characters/hearthling/female/skeleton/head.qb": [{ "surface": "ember", "color": "#e8642c" }]
+}
