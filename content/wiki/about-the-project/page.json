@@ -1,0 +1,14 @@
+{
+  "align": "justify",
+  "words": {
+    "en": {
+      "title": "About the Project"
+    },
+    "pt-BR": {
+      "title": "Sobre o Projeto"
+    }
+  },
+  "parent": "the-project",
+  "categories": [],
+  "picture": "picture.gif"
+}

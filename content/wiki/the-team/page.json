@@ -8,7 +8,7 @@
       "title": "A Equipe Gearfinder"
     }
   },
-  "parent": null,
+  "parent": "the-project",
   "categories": [
     "the-team"
   ],

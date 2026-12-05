@@ -47,6 +47,15 @@
       },
       "icon": "solid/download",
       "show": "both"
+    },
+    {
+      "kind": "wiki",
+      "labels": {
+        "en": "Wiki",
+        "pt-BR": "Wiki"
+      },
+      "icon": "solid/envelopes-bulk",
+      "show": "both"
     }
   ],
   "bar": {
