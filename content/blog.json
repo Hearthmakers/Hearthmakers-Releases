@@ -178,7 +178,7 @@
     "footerAlign": "justify"
   },
   "wiki": {
-    "on": false,
+    "on": true,
     "intro": {
       "en": "",
       "pt-BR": ""
