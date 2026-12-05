@@ -1,0 +1,16 @@
+{
+  "align": "justify",
+  "words": {
+    "en": {
+      "title": "The Gearfinder Team"
+    },
+    "pt-BR": {
+      "title": "A Equipe Gearfinder"
+    }
+  },
+  "parent": null,
+  "categories": [
+    "the-team"
+  ],
+  "picture": "picture.gif"
+}

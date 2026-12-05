@@ -158,7 +158,8 @@
       "post": true,
       "list": true,
       "gallery": true,
-      "page": true
+      "page": true,
+      "wiki": false
     },
     "side": "right",
     "footer": {
@@ -166,5 +167,21 @@
       "pt-BR": ""
     },
     "footerAlign": "justify"
+  },
+  "wiki": {
+    "on": false,
+    "intro": {
+      "en": "",
+      "pt-BR": ""
+    },
+    "categories": [
+      {
+        "id": "the-team",
+        "names": {
+          "en": "The Team",
+          "pt-BR": "A Equipe"
+        }
+      }
+    ]
   }
 }
