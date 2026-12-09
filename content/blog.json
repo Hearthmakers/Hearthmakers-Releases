@@ -172,8 +172,8 @@
     },
     "side": "right",
     "footer": {
-      "en": "",
-      "pt-BR": ""
+      "en": "[Privacy Policy](pages/privacy/)",
+      "pt-BR": "[Política de Privacidade](pages/privacy/)"
     },
     "footerAlign": "justify"
   },
