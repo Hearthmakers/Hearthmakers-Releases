@@ -1,0 +1,12 @@
+-- The big parts of a world's record, a row each, apart from the world's row: each construction (`construction:<id>`), each
+-- building site (`site:<id>`), and what was harvested (`harvested`). A storage or a farm changing then writes the world's
+-- small row alone, not every construction's blocks (see save/world-parts.ts). A world whose row still holds them, written
+-- before this table, has them moved here when the server starts (RegistrySave.start). `made` keeps the order each part was
+-- first written in: the order the registry reads them back in.
+CREATE TABLE world_parts (
+  world text NOT NULL,
+  part text NOT NULL,
+  made bigserial NOT NULL,
+  data jsonb NOT NULL,
+  PRIMARY KEY (world, part)
+);
