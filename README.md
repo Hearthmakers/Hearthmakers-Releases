@@ -53,7 +53,7 @@ MAX_PLAYERS=32
 
 **Updating.** When a newer server is out, the server says so in its window and its panel. The panel's Update, or `update` typed in the window, downloads it in place of the old one. Players' games always come from the site, so keep the server up to date: a server on another version shows as such in the Multiplayer window.
 
-**Pterodactyl** (Pelican too): import the [Hearthmakers egg](https://hearthmakers.the-gearfinder.org/server/egg-hearthmakers.json) under Admin → Nests → Import Egg. Its settings are the egg's variables, with no `server.env`.
+**Pterodactyl and Pelican** — [Download the Hearthmakers egg](https://hearthmakers.the-gearfinder.org/server/download-egg.html) and import it under Admin → Nests → Import Egg. Its settings are the egg's variables, with no `server.env`.
 
 **Plugins** make a server your own: commands, rules, rewards and windows. Put a plugin's folder in a `plugins` folder beside `server.env` and restart. The [Plugin API docs](https://github.com/Hearthmakers/Hearthmakers-Docs) say how to write one.
 
@@ -71,7 +71,7 @@ MAX_PLAYERS=32
 
 - **The root** is the development blog, in English and in Portuguese (`pt-br/`). Its sources are in `content/`.
 - **`desktop/game/`** holds the game's files that the apps download: a manifest, each file by its hash, and the versions.
-- **`server/egg-hearthmakers.json`** is the Pterodactyl egg.
+- [Download the Pterodactyl egg](https://hearthmakers.the-gearfinder.org/server/download-egg.html). The panel uses [the raw JSON](https://hearthmakers.the-gearfinder.org/server/egg-hearthmakers.json) for updates.
 
 The game's files, the egg and the releases are published automatically at every release of the game, so `desktop/` and `server/` are never changed by hand.
 
