@@ -7,10 +7,15 @@
   <link rel="stylesheet" href="../theme/style.css">
   <style>
     .page { justify-content: center; align-items: center; padding: 16px; }
-    .board { flex: none; width: min(640px, 100%); text-align: center; }
+    /* The title beam extends 15px above the sign. Keep it inside the board's 36px inset. */
+    .board { flex: none; width: min(640px, 100%); padding-top: 51px; text-align: center; }
     .board p { margin: 0 0 18px; }
     .board .primary { max-width: 100%; }
     .board strong { display: block; }
+    @media (max-height: 400px) {
+      .page { padding-block: 6px; }
+      .section-title, .board p { margin-bottom: 12px; }
+    }
     @media (max-width: 420px) {
       .section-title { font-size: 23px; padding-inline: 16px; }
     }
