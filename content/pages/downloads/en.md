@@ -10,6 +10,6 @@
 ### **Server:**
 
 - **Server App:** [App Download](https://github.com/Hearthmakers/Hearthmakers-Releases/releases?q=server&expanded=true)
-- **Pterodactyl Egg:** [Download JSON](https://hearthmakers.the-gearfinder.org/server/download-egg.html?lang=en)
+- **Pterodactyl Egg:** [Download JSON](https://hearthmakers.net/server/download-egg.html?lang=en)
 
 ---

@@ -12,7 +12,7 @@
   <a href="https://github.com/Hearthmakers/Hearthmakers-Releases/releases/latest"><img src="https://img.shields.io/badge/Download-Windows%20%7C%20Linux-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="Download for Windows and Linux" /></a>
   <a href="https://github.com/Hearthmakers/Hearthmakers-Releases/releases?q=android&expanded=true"><img src="https://img.shields.io/badge/Download-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android" /></a>
   <a href="https://github.com/Hearthmakers/Hearthmakers-Releases/releases?q=server&expanded=true"><img src="https://img.shields.io/badge/Download-Server-6E5494?style=for-the-badge&logo=github&logoColor=white" alt="Download the server" /></a>
-  <a href="https://hearthmakers.the-gearfinder.org"><img src="https://img.shields.io/badge/Website%20%26%20Blog-C8792A?style=for-the-badge&logo=rss&logoColor=white" alt="Website and blog" /></a>
+  <a href="https://hearthmakers.net"><img src="https://img.shields.io/badge/Website%20%26%20Blog-C8792A?style=for-the-badge&logo=rss&logoColor=white" alt="Website and blog" /></a>
 </p>
 
 ## Play
@@ -53,7 +53,7 @@ MAX_PLAYERS=32
 
 **Updating.** When a newer server is out, the server says so in its window and its panel. The panel's Update, or `update` typed in the window, downloads it in place of the old one. Players' games always come from the site, so keep the server up to date: a server on another version shows as such in the Multiplayer window.
 
-**Pterodactyl and Pelican** — [Download the Hearthmakers egg](https://hearthmakers.the-gearfinder.org/server/download-egg.html) and import it under Admin → Nests → Import Egg. Its settings are the egg's variables, with no `server.env`.
+**Pterodactyl and Pelican** — [Download the Hearthmakers egg](https://hearthmakers.net/server/download-egg.html) and import it under Admin → Nests → Import Egg. Its settings are the egg's variables, with no `server.env`.
 
 **Plugins** make a server your own: commands, rules, rewards and windows. Put a plugin's folder in a `plugins` folder beside `server.env` and restart. The [Plugin API docs](https://github.com/Hearthmakers/Hearthmakers-Docs) say how to write one.
 
@@ -67,17 +67,17 @@ MAX_PLAYERS=32
 
 ## The website
 
-[hearthmakers.the-gearfinder.org](https://hearthmakers.the-gearfinder.org) is this repository on GitHub Pages:
+[hearthmakers.net](https://hearthmakers.net) is this repository on GitHub Pages:
 
 - **The root** is the development blog, in English and in Portuguese (`pt-br/`). Its sources are in `content/`.
 - **`desktop/game/`** holds the game's files that the apps download: a manifest, each file by its hash, and the versions.
-- [Download the Pterodactyl egg](https://hearthmakers.the-gearfinder.org/server/download-egg.html). The panel uses [the raw JSON](https://hearthmakers.the-gearfinder.org/server/egg-hearthmakers.json) for updates.
+- [Download the Pterodactyl egg](https://hearthmakers.net/server/download-egg.html). The panel uses [the raw JSON](https://hearthmakers.net/server/egg-hearthmakers.json) for updates.
 
 The game's files, the egg and the releases are published automatically at every release of the game, so `desktop/` and `server/` are never changed by hand.
 
 ## Community
 
-Follow the development on the [blog](https://hearthmakers.the-gearfinder.org) and talk with the team on [Discord](https://discord.gg/wvG9pxJbRN).
+Follow the development on the [blog](https://hearthmakers.net) and talk with the team on [Discord](https://discord.gg/wvG9pxJbRN).
 
 ---
 

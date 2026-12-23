@@ -7,5 +7,5 @@
 
 ### **Servidor:**
 - **Aplicativo de Servidor:** [Download do App](https://github.com/Hearthmakers/Hearthmakers-Releases/releases?q=server&expanded=true)
-- **Pterodactyl Egg:** [Baixar JSON](https://hearthmakers.the-gearfinder.org/server/download-egg.html?lang=pt-BR)
+- **Pterodactyl Egg:** [Baixar JSON](https://hearthmakers.net/server/download-egg.html?lang=pt-BR)
 ---
